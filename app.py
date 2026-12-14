@@ -13,9 +13,9 @@ with st.sidebar:
     st.title("🌿 Kelompok 7")
     st.markdown("**Tugas Besar Pengolahan Citra**")
     st.divider()
-    st.subheader("👨‍💻 Tim Developer")
+    st.subheader("👨‍💻 Anggota Kelompok")
     st.markdown("""
-    * **Rahman Alfando**
+    
     * **Muhammad Ihsan** (NPM: 23105111123)
     * **Ricad Rahnanda** (NPM: 22105111110)
     * **Muhammad Al Ghifari** (NPM: 23105111093)
